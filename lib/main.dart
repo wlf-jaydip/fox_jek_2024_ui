@@ -14,10 +14,13 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       title: 'Flutter Demo',
+      theme: ThemeData(
+        fontFamily: "urbanist_base",
+      ),
       builder: (context, child) {
         deviceWidth = MediaQuery.sizeOf(context).width;
         deviceHeight = MediaQuery.sizeOf(context).height;
-        deviceAverageHeight = (deviceWidth + deviceHeight) / 2;
+        deviceAverageSize = (deviceWidth + deviceHeight) / 2;
         return child!;
       },
       home: SplashScreen(),
